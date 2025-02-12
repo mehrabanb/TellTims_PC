@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td1</name>
+   <tag></tag>
+   <elementGuidId>4d63db11-962f-4d6e-a269-8bd79b1fa5d9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//tbody/tr[1]/td[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//tbody/tr[1]/td[1]</value>
+      <webElementGuid>bc91e726-0eaa-4225-b988-afacf13e3499</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

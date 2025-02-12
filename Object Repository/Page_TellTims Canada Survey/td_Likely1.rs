@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td_Likely1</name>
+   <tag></tag>
+   <elementGuidId>3b24c1bc-c40f-496b-9292-ade8d4655473</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='QID44']/div[3]/div/fieldset/div/table/tbody/tr/td[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>td</value>
+      <webElementGuid>d0c755bf-d8cd-4293-83c1-84cabac16f60</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>c5   </value>
+      <webElementGuid>522f149f-3903-4b44-964c-32e941349e2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>        Likely   </value>
+      <webElementGuid>f43d6f55-45f7-40f2-bc69-c926e9b63784</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;QID44&quot;)/div[@class=&quot;Inner BorderColor Likert&quot;]/div[@class=&quot;InnerInner BorderColor SingleAnswer&quot;]/fieldset[1]/div[@class=&quot;QuestionBody  q-matrix desktop&quot;]/table[@class=&quot;ChoiceStructure&quot;]/tbody[1]/tr[@class=&quot;ChoiceRow&quot;]/td[@class=&quot;c5&quot;]</value>
+      <webElementGuid>7311ed86-3bed-489d-afea-a3b9b54ae8c1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Page_TellTims Canada Survey/iframe_Capture object_Home_iframe__T3nfU</value>
+      <webElementGuid>3ad26738-45a5-41a0-a42c-939f393978f6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='QID44']/div[3]/div/fieldset/div/table/tbody/tr/td[2]</value>
+      <webElementGuid>f4c8cd7e-59bb-4ca3-84ff-3acbdb025db4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Highly Likely'])[2]/following::td[1]</value>
+      <webElementGuid>6d6b4e9c-6adc-44f3-b48c-13d31b94a10c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Likely'])[2]/following::td[2]</value>
+      <webElementGuid>2a67e548-cc4f-4334-895b-61a20f7bfa8b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Somewhat Likely'])[2]/preceding::td[1]</value>
+      <webElementGuid>7dbdb2d2-d641-492f-8ca0-ae1e85e41713</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//fieldset/div/table/tbody/tr/td[2]</value>
+      <webElementGuid>ed36d411-48f4-47ca-aaa0-68345ffe5a1a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//td[(text() = '        Likely   ' or . = '        Likely   ')]</value>
+      <webElementGuid>8397acee-bfd8-45c5-a983-6eab92be60aa</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

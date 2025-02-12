@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td_Satisfied5</name>
+   <tag></tag>
+   <elementGuidId>6daf268b-f25d-4fde-ab38-e6f4df20e22d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='QID23']/div[3]/div/fieldset/div/table/tbody/tr[5]/td[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>td</value>
+      <webElementGuid>d0df8571-8fa1-4d54-b236-6cfbb954d3c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>c5   </value>
+      <webElementGuid>bcae010a-0645-42a2-b392-6551494956cd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>        Satisfied   </value>
+      <webElementGuid>bc33ebb2-ae30-4ec9-9909-5c65cf43c76b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;QID23&quot;)/div[@class=&quot;Inner BorderColor Likert&quot;]/div[@class=&quot;InnerInner BorderColor SingleAnswer&quot;]/fieldset[1]/div[@class=&quot;QuestionBody  q-matrix desktop&quot;]/table[@class=&quot;ChoiceStructure&quot;]/tbody[1]/tr[@class=&quot;ChoiceRow&quot;]/td[@class=&quot;c5&quot;]</value>
+      <webElementGuid>5060a129-4fae-4ad9-9fab-e2e22bfc9c81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Page_TellTims Canada Survey/iframe_Capture object_Home_iframe__T3nfU</value>
+      <webElementGuid>595b961a-339d-4f04-9516-2d9d7dc6f7d6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='QID23']/div[3]/div/fieldset/div/table/tbody/tr[5]/td[2]</value>
+      <webElementGuid>f3675cde-66bd-4988-a976-33feaf0d34e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Highly Satisfied'])[6]/following::td[1]</value>
+      <webElementGuid>9afc3fb5-edb3-48c9-8c94-0af097bc05f6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Interior cleanliness of the restaurant'])[1]/following::td[2]</value>
+      <webElementGuid>01925b14-b6d9-4893-9a1b-3af41e483778</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Neither Dissatisfied nor Satisfied'])[6]/preceding::td[1]</value>
+      <webElementGuid>c3d9b99e-16ab-4410-8bc7-d3d732ada603</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[5]/td[2]</value>
+      <webElementGuid>a1fb2034-ccf8-4f5f-92d0-e31f6b4089ac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//td[(text() = '        Satisfied   ' or . = '        Satisfied   ')]</value>
+      <webElementGuid>88adeecb-c393-4205-becf-0398fa2f8a44</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

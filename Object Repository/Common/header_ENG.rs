@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>header_ENG</name>
+   <tag></tag>
+   <elementGuidId>8f2ff95d-4e8d-4979-b2b9-a43f0c03da78</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//span[normalize-space()='English']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//span[normalize-space()='English']</value>
+      <webElementGuid>d3f9b483-50a8-4e40-be5a-605646d94190</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

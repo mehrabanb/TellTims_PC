@@ -1,0 +1,250 @@
+import static helpers.Helpers.*
+
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+import org.openqa.selenium.JavascriptExecutor as JavascriptExecutor
+import org.openqa.selenium.By as By
+import org.openqa.selenium.WebElement as WebElement
+
+//Opening TellTims:
+WebUI.openBrowser("https://Telltims.ca")
+
+TestObject to
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT')
+
+WebUI.setText(to, '712217501045911050530')
+
+to_NextButton = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton')
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Yes')
+
+WebUI.waitForElementClickable(to, 5)
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to_Satisfied = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Satisfied1')
+
+WebUI.click(to_Satisfied)
+
+WebUI.click(to_NextButton)
+
+to_textarea =  findTestObject('Object Repository/Page_TellTims Canada Survey/textarea_What could we have done better to improve your experience_QRQID80TEXT')
+
+WebUI.click(to_textarea)
+
+WebUI.setText(to_textarea, 'NA')
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Carry-Out')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Front counter')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Beverage only')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+//click radio buttons: 
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Satisfied_1')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Satisfied2')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Satisfied3')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Satisfied4')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Satisfied5')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Satisfied_6')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+WebUI.waitForElementPresent(to_NextButton, 5)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_The following questions will help us better understand your experience_NextButton')
+
+WebUI.click(to)
+
+//to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Something else_QRQID2913TEXT')
+//
+//WebUI.setText(to, 'Cleanness of front counter')
+//
+//WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Likely1')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Likely2')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No1')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No2')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Hot Beverage (e.g., Latte, Cappuccino, etc.)')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Original Blend')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Satisfied2')
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+//click radio buttons
+findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_appearance')
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_appearance')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_flavor')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_packaging')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_portion')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_quality')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_taste')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_temperature')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_value')
+
+WebUI.click(to)
+
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Highly Dissatisfied_NextButton')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Likely')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Not At All Likely_NextButton')
+
+WebUI.click(to)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/textarea_What could we have done better to improve the Original Blend_QRQID79TEXT')
+
+WebUI.click(to)
+
+WebUI.setText(to, 'NA')
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_What could we have done better to improve the Original Blend_NextButton')
+
+WebUI.click(to)
+
+
+//get validation code: 
+xpath = '//*[@id="__next"]/div/main/iframe'
+to = findTestObject('Object Repository/Common/element_by_xpath', [('xpath') : xpath])
+
+WebUI.switchToDefaultContent()
+WebUI.switchToFrame(to, 5)
+
+xpath = '/html/body/div[3]/div/form/div/div[2]/div[2]/div[3]/div[1]/div/strong[1]'
+
+to = findTestObject('Object Repository/Common/element_by_xpath', [('xpath') : xpath])
+
+String validation_code = WebUI.getText(to)
+
+println validation_code
+
+WebUI.comment("$validation_code")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

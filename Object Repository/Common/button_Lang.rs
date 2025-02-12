@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Lang</name>
+   <tag></tag>
+   <elementGuidId>2966d719-faad-469f-b6fb-7f2ea8e2d1b2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//a[@class='header-button']//span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[@class='header-button']//span</value>
+      <webElementGuid>4f4863e2-57cb-4f0e-b653-0267ae4e5cfe</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
