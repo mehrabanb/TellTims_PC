@@ -26,11 +26,13 @@ import org.openqa.selenium.WebElement as WebElement
 //Opening TellTims:
 WebUI.openBrowser("https://Telltims.ca")
 
+WebUI.maximizeWindow()
+
 TestObject to
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT')
 
-WebUI.setText(to, '712217501045911050530')
+WebUI.setText(to, '817222401051912056540')
 
 to_NextButton = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton')
 
@@ -106,6 +108,9 @@ WebUI.click(to_NextButton)
 WebUI.waitForElementPresent(to_NextButton, 5)
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_The following questions will help us better understand your experience_NextButton')
+
+
+//to = findTestObject('Object Repository/Common/element_by_xpath', [('xpath') : '//*[@id="NextButton"]'])
 
 WebUI.click(to)
 

@@ -6,18 +6,18 @@
    <elementGuidId>6419260e-cad1-4378-b3f2-2553cd4a5c20</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>BASIC</key>
-         <value>${xpath}</value>
-      </entry>
-      <entry>
          <key>IMAGE</key>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>xpath = '${xpath}'</value>
       </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>${xpath}</value>
+      </entry>
    </selectorCollection>
-   <selectorMethod>XPATH</selectorMethod>
+   <selectorMethod>BASIC</selectorMethod>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -25,7 +25,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>${xpath}</value>
-      <webElementGuid>b543167d-abca-4f1d-90e4-68ba536d12c6</webElementGuid>
+      <webElementGuid>3c3f72f1-9811-4c42-b8aa-335ed194301a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -33,6 +33,6 @@
       <name>xpath</name>
       <type>Main</type>
       <value>'${xpath}'</value>
-      <webElementGuid>5253ba79-ebd0-4fd0-a153-eaacac5944fc</webElementGuid>
+      <webElementGuid>366e0718-d14b-4cb8-94cc-2cf6cacbe4ec</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

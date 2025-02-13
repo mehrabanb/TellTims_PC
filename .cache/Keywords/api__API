@@ -1,0 +1,172 @@
+{
+  "keywordFileContentHash": "84EE1ABC18E5A5D141E7FB7B3B3E7547",
+  "keywordClasses": [
+    {
+      "name": "api.API",
+      "keywordMethods": [
+        {
+          "name": "verifyStatusCode",
+          "parameters": [
+            {
+              "name": "request",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "com.kms.katalon.core.testobject.TestObject",
+                "unresolvedClassName": "TestObject",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "expectedStatusCode",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "int",
+                "unresolvedClassName": "int",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": true,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": "/**\r\n\t * Send request and verify status code\r\n\t * @param request request object, must be an instance of RequestObject\r\n\t * @param expectedStatusCode\r\n\t * @return a boolean to indicate whether the response status code equals the expected one\r\n\t */"
+        },
+        {
+          "name": "addBasicAuthorizationProperty",
+          "parameters": [
+            {
+              "name": "request",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "com.kms.katalon.core.testobject.TestObject",
+                "unresolvedClassName": "TestObject",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "username",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "password",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": "/**\r\n\t * Add Header basic authorization field,\r\n\t * this field value is Base64 encoded token from user name and password\r\n\t * @param request object, must be an instance of RequestObject\r\n\t * @param username username\r\n\t * @param password password\r\n\t * @return the original request object with basic authorization header field added\r\n\t */"
+        },
+        {
+          "name": "setTodayDate",
+          "parameters": [],
+          "javadoc": "/** Getting today\u0027s date *\r\n\t * \r\n\t * @author BarimaMe\r\n\t *\r\n\t */"
+        },
+        {
+          "name": "setFutureDate",
+          "parameters": [],
+          "javadoc": "/** set future date, one day ahead of current date\r\n\t * @author BarimaMe\r\n\t */"
+        },
+        {
+          "name": "setFutureDateTime",
+          "parameters": [
+            {
+              "name": "noOfDays",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "int",
+                "unresolvedClassName": "int",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": true,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "hrs_difference",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "int",
+                "unresolvedClassName": "int",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": true,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": "/** set future date, with hours difference (Daylight saving) for timestamp verification\r\n\t * @author BarimaMe\r\n\t */"
+        },
+        {
+          "name": "setTodayDateTime",
+          "parameters": [],
+          "javadoc": "/** Getting today\u0027s date and time *\r\n\t *\r\n\t * @author BarimaMe\r\n\t *\r\n\t */"
+        },
+        {
+          "name": "setEarlierDateTime",
+          "parameters": [],
+          "javadoc": "/** Getting yesterday\u0027s date and time *\r\n\t *\r\n\t * @author BarimaMe\r\n\t *\r\n\t */"
+        },
+        {
+          "name": "findClientReferenceNumber",
+          "parameters": [
+            {
+              "name": "jsonData",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.Object",
+                "unresolvedClassName": "java.lang.Object",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": true,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "caReferenceNumber",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.Object",
+                "unresolvedClassName": "java.lang.Object",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": true,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": "/** function to get jsonData and caReferenceNumber as parameters from response and return corresponding clientReferenceNumber *\r\n\t * \r\n\t * @param jsonData\r\n\t * @param caReferenceNumber\r\n\t * @return\r\n\t */"
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}
