@@ -32,7 +32,7 @@ TestObject to
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT')
 
-WebUI.setText(to, '817222401051912056540')
+WebUI.setText(to, '910216001010932050510')
 
 to_NextButton = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton')
 
@@ -229,6 +229,8 @@ WebUI.switchToFrame(to, 5)
 xpath = '/html/body/div[3]/div/form/div/div[2]/div[2]/div[3]/div[1]/div/strong[1]'
 
 to = findTestObject('Object Repository/Common/element_by_xpath', [('xpath') : xpath])
+
+WebUI.waitForElementPresent(to, 10)
 
 String validation_code = WebUI.getText(to)
 
