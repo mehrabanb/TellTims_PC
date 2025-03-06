@@ -32,6 +32,8 @@ TestObject to
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT')
 
+def survey_number = survey_number
+
 WebUI.setText(to, '910216001010932050510')
 
 to_NextButton = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton')
