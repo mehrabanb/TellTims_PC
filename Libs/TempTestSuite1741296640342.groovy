@@ -29,8 +29,8 @@ DriverCleanerCollector.getInstance().addDriverCleaner(new com.kms.katalon.core.t
 
 
 
-RunConfiguration.setExecutionSettingFile("C:\\GitHub\\TellTims_PC\\Reports\\20250306_155837\\TellTims\\20250306_155837\\execution.properties")
+RunConfiguration.setExecutionSettingFile("C:\\GitHub\\TellTims_PC\\Reports\\20250306_163040\\TellTims\\20250306_163040\\execution.properties")
 
 TestCaseMain.beforeStart()
 
-TestCaseMain.startTestSuite('Test Suites/TellTims', suiteProperties, new File("C:\\GitHub\\TellTims_PC\\Reports\\20250306_155837\\TellTims\\20250306_155837\\testCaseBinding"))
+TestCaseMain.startTestSuite('Test Suites/TellTims', suiteProperties, new File("C:\\GitHub\\TellTims_PC\\Reports\\20250306_163040\\TellTims\\20250306_163040\\testCaseBinding"))

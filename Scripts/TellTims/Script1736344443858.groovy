@@ -34,7 +34,7 @@ to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome
 
 def survey_number = survey_number
 
-WebUI.setText(to, '910216001010932050510')
+WebUI.setText(to, survey_number)
 
 to_NextButton = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton')
 
@@ -240,7 +240,7 @@ println validation_code
 
 WebUI.comment("$validation_code")
 
-
+WebUI.delay(60)
 
 
 

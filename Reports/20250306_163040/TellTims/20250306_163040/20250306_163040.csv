@@ -1,0 +1,64 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TellTims,Chrome 133.0.0.0,,,2025-03-06 16:30:43,2025-03-06 16:33:06,2m - 23.447s,FAILED
+,,,,,,,
+Test Cases/TellTims,Chrome 133.0.0.0,,,2025-03-06 16:30:43,2025-03-06 16:30:56,12.663s,FAILED
+"openBrowser(""https://Telltims.ca"")",Chrome 133.0.0.0,,,2025-03-06 16:30:44,2025-03-06 16:30:50,5.980s,PASSED
+maximizeWindow(),Chrome 133.0.0.0,,,2025-03-06 16:30:50,2025-03-06 16:30:50,0.151s,PASSED
+to = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>,Chrome 133.0.0.0,,,2025-03-06 16:30:50,2025-03-06 16:30:50,0.004s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT"")",Chrome 133.0.0.0,,,2025-03-06 16:30:50,2025-03-06 16:30:50,0.268s,PASSED
+survey_number = survey_number,Chrome 133.0.0.0,,,2025-03-06 16:30:50,2025-03-06 16:30:50,0.001s,PASSED
+"setText(to, survey_number)",Chrome 133.0.0.0,,,2025-03-06 16:30:50,2025-03-06 16:30:51,0.863s,PASSED
+"to_NextButton = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton"")",Chrome 133.0.0.0,,,2025-03-06 16:30:51,2025-03-06 16:30:51,0.125s,PASSED
+click(to_NextButton),Chrome 133.0.0.0,,,2025-03-06 16:30:51,2025-03-06 16:30:53,1.149s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/label_Yes"")",Chrome 133.0.0.0,,,2025-03-06 16:30:53,2025-03-06 16:30:53,0.149s,PASSED
+"waitForElementClickable(to, 5)",Chrome 133.0.0.0,,,2025-03-06 16:30:53,2025-03-06 16:30:56,3.393s,FAILED
+,,,,,,,
+Test Cases/TellTims,Chrome 133.0.0.0,,,2025-03-06 16:30:56,2025-03-06 16:31:07,11.334s,FAILED
+"openBrowser(""https://Telltims.ca"")",Chrome 133.0.0.0,,,2025-03-06 16:30:56,2025-03-06 16:30:58,2.184s,PASSED
+maximizeWindow(),Chrome 133.0.0.0,,,2025-03-06 16:30:58,2025-03-06 16:31:01,2.486s,PASSED
+to = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>,Chrome 133.0.0.0,,,2025-03-06 16:31:01,2025-03-06 16:31:01,0.002s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT"")",Chrome 133.0.0.0,,,2025-03-06 16:31:01,2025-03-06 16:31:01,0.168s,PASSED
+survey_number = survey_number,Chrome 133.0.0.0,,,2025-03-06 16:31:01,2025-03-06 16:31:01,0.002s,PASSED
+"setText(to, survey_number)",Chrome 133.0.0.0,,,2025-03-06 16:31:01,2025-03-06 16:31:02,0.601s,PASSED
+"to_NextButton = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton"")",Chrome 133.0.0.0,,,2025-03-06 16:31:02,2025-03-06 16:31:02,0.107s,PASSED
+click(to_NextButton),Chrome 133.0.0.0,,,2025-03-06 16:31:02,2025-03-06 16:31:02,0.541s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/label_Yes"")",Chrome 133.0.0.0,,,2025-03-06 16:31:02,2025-03-06 16:31:02,0.148s,PASSED
+"waitForElementClickable(to, 5)",Chrome 133.0.0.0,,,2025-03-06 16:31:02,2025-03-06 16:31:07,5.036s,FAILED
+,,,,,,,
+Test Cases/TellTims,Chrome 133.0.0.0,,,2025-03-06 16:31:07,2025-03-06 16:31:52,44.282s,FAILED
+"openBrowser(""https://Telltims.ca"")",Chrome 133.0.0.0,,,2025-03-06 16:31:08,2025-03-06 16:31:12,4.655s,PASSED
+maximizeWindow(),Chrome 133.0.0.0,,,2025-03-06 16:31:12,2025-03-06 16:31:12,0.081s,PASSED
+to = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>,Chrome 133.0.0.0,,,2025-03-06 16:31:12,2025-03-06 16:31:12,0.001s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT"")",Chrome 133.0.0.0,,,2025-03-06 16:31:12,2025-03-06 16:31:12,0.244s,PASSED
+survey_number = survey_number,Chrome 133.0.0.0,,,2025-03-06 16:31:12,2025-03-06 16:31:12,0.000s,PASSED
+"setText(to, survey_number)",Chrome 133.0.0.0,,,2025-03-06 16:31:12,2025-03-06 16:31:13,0.632s,PASSED
+"to_NextButton = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton"")",Chrome 133.0.0.0,,,2025-03-06 16:31:13,2025-03-06 16:31:13,0.122s,PASSED
+click(to_NextButton),Chrome 133.0.0.0,,,2025-03-06 16:31:13,2025-03-06 16:31:14,0.512s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/label_Yes"")",Chrome 133.0.0.0,,,2025-03-06 16:31:14,2025-03-06 16:31:14,0.150s,PASSED
+"waitForElementClickable(to, 5)",Chrome 133.0.0.0,,,2025-03-06 16:31:14,2025-03-06 16:31:20,6.399s,PASSED
+click(to),Chrome 133.0.0.0,,,2025-03-06 16:31:20,2025-03-06 16:31:52,31.457s,FAILED
+,,,,,,,
+Test Cases/TellTims,Chrome 133.0.0.0,,,2025-03-06 16:31:52,2025-03-06 16:32:37,45.638s,FAILED
+"openBrowser(""https://Telltims.ca"")",Chrome 133.0.0.0,,,2025-03-06 16:31:52,2025-03-06 16:31:57,5.466s,PASSED
+maximizeWindow(),Chrome 133.0.0.0,,,2025-03-06 16:31:57,2025-03-06 16:31:57,0.074s,PASSED
+to = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>,Chrome 133.0.0.0,,,2025-03-06 16:31:57,2025-03-06 16:31:57,0.001s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT"")",Chrome 133.0.0.0,,,2025-03-06 16:31:57,2025-03-06 16:31:58,0.246s,PASSED
+survey_number = survey_number,Chrome 133.0.0.0,,,2025-03-06 16:31:58,2025-03-06 16:31:58,0.001s,PASSED
+"setText(to, survey_number)",Chrome 133.0.0.0,,,2025-03-06 16:31:58,2025-03-06 16:31:58,0.609s,PASSED
+"to_NextButton = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton"")",Chrome 133.0.0.0,,,2025-03-06 16:31:58,2025-03-06 16:31:58,0.150s,PASSED
+click(to_NextButton),Chrome 133.0.0.0,,,2025-03-06 16:31:58,2025-03-06 16:31:59,0.836s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/label_Yes"")",Chrome 133.0.0.0,,,2025-03-06 16:31:59,2025-03-06 16:31:59,0.204s,PASSED
+"waitForElementClickable(to, 5)",Chrome 133.0.0.0,,,2025-03-06 16:31:59,2025-03-06 16:32:06,6.382s,PASSED
+click(to),Chrome 133.0.0.0,,,2025-03-06 16:32:06,2025-03-06 16:32:37,31.647s,FAILED
+,,,,,,,
+Test Cases/TellTims,Chrome 133.0.0.0,,,2025-03-06 16:32:37,2025-03-06 16:33:06,29.009s,FAILED
+"openBrowser(""https://Telltims.ca"")",Chrome 133.0.0.0,,,2025-03-06 16:32:37,2025-03-06 16:32:42,4.786s,PASSED
+maximizeWindow(),Chrome 133.0.0.0,,,2025-03-06 16:32:42,2025-03-06 16:32:42,0.096s,PASSED
+to = <not implemented yet for class: org.codehaus.groovy.ast.expr.EmptyExpression>,Chrome 133.0.0.0,,,2025-03-06 16:32:42,2025-03-06 16:32:42,0.001s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT"")",Chrome 133.0.0.0,,,2025-03-06 16:32:42,2025-03-06 16:32:43,0.199s,PASSED
+survey_number = survey_number,Chrome 133.0.0.0,,,2025-03-06 16:32:43,2025-03-06 16:32:43,0.001s,PASSED
+"setText(to, survey_number)",Chrome 133.0.0.0,,,2025-03-06 16:32:43,2025-03-06 16:32:43,0.617s,PASSED
+"to_NextButton = findTestObject(""Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_NextButton"")",Chrome 133.0.0.0,,,2025-03-06 16:32:43,2025-03-06 16:32:43,0.126s,PASSED
+click(to_NextButton),Chrome 133.0.0.0,,,2025-03-06 16:32:43,2025-03-06 16:32:44,0.532s,PASSED
+"to = findTestObject(""Object Repository/Page_TellTims Canada Survey/label_Yes"")",Chrome 133.0.0.0,,,2025-03-06 16:32:44,2025-03-06 16:32:44,0.160s,PASSED
+"waitForElementClickable(to, 5)",Chrome 133.0.0.0,,,2025-03-06 16:32:44,2025-03-06 16:33:06,22.462s,FAILED
