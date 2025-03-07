@@ -1,3 +1,10 @@
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+
+import com.kms.katalon.core.testobject.TestObject
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.keyword.excel.ExcelKeywords as ExcelKeywords
+
 import static helpers.Helpers.*
 
 import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
@@ -23,6 +30,11 @@ import org.openqa.selenium.JavascriptExecutor as JavascriptExecutor
 import org.openqa.selenium.By as By
 import org.openqa.selenium.WebElement as WebElement
 
+import com.kms.katalon.keyword.excel.ExcelKeywords as ExcelKeywords
+import com.kms.katalon.core.configuration.RunConfiguration
+
+
+
 //Opening TellTims:
 WebUI.openBrowser("https://Telltims.ca")
 
@@ -32,7 +44,29 @@ TestObject to
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Welcome to the Tell Tims Survey_QRQID9TEXT')
 
+
+//def variables: 
 def survey_number = survey_number
+
+excel_path = "Data Files/survey_numbers.xlsx"
+data = findTestData("Data Files/survey_numbers (1)")
+
+WebUI.comment("$data")
+
+println data
+
+def int dataExcelRow = data.getRowNumbers()
+
+println "Total number of rows: $dataExcelRow"
+
+def workbook = ExcelKeywords.getWorkbook("${RunConfiguration.projectDir}/Data Files/survey_numbers.xlsx")
+
+def sheet = ExcelKeywords.getExcelSheet(workbook, 'sheet1')
+
+
+
+
+
 
 WebUI.setText(to, survey_number)
 

@@ -6,6 +6,7 @@
    <UUID>fb297a42-5255-4934-b3aa-3fd387ba8175</UUID>
    <migratedVersion>5.9.0</migratedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
+   <projectFileLocation>C:\GitHub\TellTims_PC\TellTims.prj</projectFileLocation>
    <sourceContent>
       <sourceFolderList>
          <sourceFolderConfiguration>
