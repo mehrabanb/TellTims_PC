@@ -92,7 +92,7 @@ to_textarea =  findTestObject('Object Repository/Page_TellTims Canada Survey/tex
 
 WebUI.click(to_textarea)
 
-WebUI.setText(to_textarea, 'NA')
+WebUI.setText(to_textarea, 'MahJabeen is the best customer service rep there. please improve others to be more like her')
 
 WebUI.click(to_NextButton)
 
