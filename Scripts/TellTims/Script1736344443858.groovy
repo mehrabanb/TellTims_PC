@@ -172,7 +172,7 @@ WebUI.click(to)
 
 WebUI.click(to_NextButton)
 
-to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No1_problem_during_your_visit')
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No1 Problem')
 
 WebUI.delay(2)
 WebUI.waitForElementClickable(to, 30)
@@ -181,7 +181,16 @@ WebUI.click(to)
 
 WebUI.click(to_NextButton)
 
-to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No2_retail merchandise product today')
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No2 retail merchandise')
+
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
+
+WebUI.click(to)
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No3_Teams Rewards')
 
 WebUI.delay(2)
 WebUI.waitForElementClickable(to, 30)

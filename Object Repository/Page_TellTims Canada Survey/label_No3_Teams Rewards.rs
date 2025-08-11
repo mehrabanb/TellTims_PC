@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
    <description></description>
-   <name>label_No2_retail merchandise product today</name>
+   <name>label_No3_Teams Rewards</name>
    <tag></tag>
-   <elementGuidId>ce41e280-dae4-4175-bdc1-e0ef8c772aa3</elementGuidId>
+   <elementGuidId>5892236d-ae06-4454-8146-2957aa05e556</elementGuidId>
    <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//label[normalize-space()='No']</value>
+      </entry>
       <entry>
          <key>CSS</key>
          <value>#QID134-2-label</value>
-      </entry>
-      <entry>
-         <key>XPATH</key>
-         <value>//label[@id='QID134-2-label']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>label</value>
-      <webElementGuid>f769e5b0-8c42-44ca-8feb-ef0227e9b828</webElementGuid>
+      <webElementGuid>81935136-8da0-4d96-a2b6-dee21dd82f77</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>for</name>
       <type>Main</type>
       <value>QR~QID134~2</value>
-      <webElementGuid>a9b08015-7f6f-4d54-b414-86018d916366</webElementGuid>
+      <webElementGuid>521e40db-78bf-4298-941d-1d6097dc6a4e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>id</name>
       <type>Main</type>
       <value>QID134-2-label</value>
-      <webElementGuid>466e2c35-30fd-4575-97fa-f55031ed06e9</webElementGuid>
+      <webElementGuid>a48b02f1-3262-4374-8f63-a0238aace2e0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>class</name>
       <type>Main</type>
       <value>SingleAnswer  ChoiceTextPositionLeft q-focused q-checked</value>
-      <webElementGuid>da1174ac-28d7-48cd-8e82-1d10ddf7938c</webElementGuid>
+      <webElementGuid>9061895a-d9f7-4a7c-a06e-306ec651be4a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>data-runtime-class-q-checked</name>
       <type>Main</type>
       <value>runtime.Choices.2.Selected</value>
-      <webElementGuid>5621f039-7358-418a-af7e-53f932cdc842</webElementGuid>
+      <webElementGuid>481684a7-d7d7-4efc-8e64-2bb49d4829c0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -63,7 +63,7 @@
       <name>text</name>
       <type>Main</type>
       <value>No</value>
-      <webElementGuid>912800ec-1ceb-4c3a-afe4-4f67da537503</webElementGuid>
+      <webElementGuid>6c8830b2-ede9-44af-92af-90eba299bf56</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;QID134-2-label&quot;)</value>
-      <webElementGuid>8b102dc3-7a66-4bc5-abd0-a12e0586b7c6</webElementGuid>
+      <webElementGuid>906e8d0b-fc41-44a5-882b-b0789957e0c9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -79,7 +79,7 @@
       <name>ref_element</name>
       <type>Main</type>
       <value>Object Repository/Page_TellTims Canada Survey/iframe_Capture object_Home_iframe__T3nfU</value>
-      <webElementGuid>4eb16efa-5c03-45c2-9907-7168af0ea6dd</webElementGuid>
+      <webElementGuid>5ff8a7b9-1a32-45a9-9fbf-b99a084c6abc</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//label[@id='QID134-2-label']</value>
-      <webElementGuid>202a6e38-76e6-4881-b51d-75953a5ccb6d</webElementGuid>
+      <webElementGuid>89ac4c66-5090-4f87-a0ec-4509677ea9cb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='QID134']/div[3]/div/fieldset/div/ul/li[2]/span/label</value>
-      <webElementGuid>de562dce-4e20-4274-ad5c-a9c88edd0b6e</webElementGuid>
+      <webElementGuid>77320b63-0afd-41a4-8291-99ce647810d0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes'])[1]/following::label[2]</value>
-      <webElementGuid>f88447bc-99ea-4f1f-81e4-190414ef78ef</webElementGuid>
+      <webElementGuid>678bcec3-ba4d-47a7-9a8b-49e07b55ecaf</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Did you buy a retail merchandise product today?'])[1]/following::label[4]</value>
-      <webElementGuid>f661f0e8-5823-43fb-8d7d-0c48f73fbd1c</webElementGuid>
+      <webElementGuid>544e7dfc-f4b7-4f00-9ed9-aa04106d704a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Powered by Qualtrics'])[1]/preceding::label[1]</value>
-      <webElementGuid>7980defd-f72a-4127-b28f-da8a96802e00</webElementGuid>
+      <webElementGuid>18b3cc92-27e4-4f51-9d92-45278f5f3836</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,7 +127,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//li[2]/span/label</value>
-      <webElementGuid>b277509f-eaa7-435e-a071-d464daeddf62</webElementGuid>
+      <webElementGuid>98378d89-0016-404c-a17b-e52857119ca0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,6 +135,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//label[@id = 'QID134-2-label' and (text() = 'No' or . = 'No')]</value>
-      <webElementGuid>7d9e2004-c353-4aa0-bebc-c760ca588e37</webElementGuid>
+      <webElementGuid>a38eb6b7-f737-4ec6-beee-d56d93906a64</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
