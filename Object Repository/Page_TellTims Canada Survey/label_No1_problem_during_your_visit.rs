@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
    <description></description>
-   <name>label_No1</name>
+   <name>label_No1_problem_during_your_visit</name>
    <tag></tag>
    <elementGuidId>01819ec9-b7ae-4dbc-8468-8b34c59c2c55</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//label[@id='QID37-2-label']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#QID37-2-label</value>
       </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//label[@id='QID37-2-label']</value>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>

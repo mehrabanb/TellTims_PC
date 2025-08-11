@@ -18,7 +18,7 @@ DriverCleanerCollector.getInstance().addDriverCleaner(new com.kms.katalon.core.w
 DriverCleanerCollector.getInstance().addDriverCleaner(new com.kms.katalon.core.testng.keyword.internal.TestNGDriverCleaner())
 
 
-RunConfiguration.setExecutionSettingFile('C:\\Users\\BarimaMe\\AppData\\Local\\Temp\\Katalon\\Test Cases\\TellTims\\20250811_092432\\execution.properties')
+RunConfiguration.setExecutionSettingFile('C:\\Users\\BarimaMe\\AppData\\Local\\Temp\\Katalon\\Test Cases\\TellTims\\20250811_095207\\execution.properties')
 
 TestCaseMain.beforeStart()
 

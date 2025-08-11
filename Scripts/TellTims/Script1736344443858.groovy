@@ -158,21 +158,33 @@ WebUI.click(to)
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Likely1')
 
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
+
 WebUI.click(to)
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Likely2')
 
-WebUI.click(to)
-
-WebUI.click(to_NextButton)
-
-to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No1')
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
 
 WebUI.click(to)
 
 WebUI.click(to_NextButton)
 
-to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No2')
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No1_problem_during_your_visit')
+
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
+
+WebUI.click(to)	
+
+WebUI.click(to_NextButton)
+
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No2_retail merchandise product today')
+
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
 
 WebUI.click(to)
 
@@ -180,17 +192,26 @@ WebUI.click(to_NextButton)
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Hot Beverage (e.g., Latte, Cappuccino, etc.)')
 
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
+
 WebUI.click(to)
 
 WebUI.click(to_NextButton)
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Original Blend')
 
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
+
 WebUI.click(to)
 
 WebUI.click(to_NextButton)
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_Satisfied2')
+
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
 
 WebUI.click(to)
 
@@ -229,10 +250,15 @@ WebUI.click(to)
 
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/Page_TellTims Canada Survey/td_Satisfied_value')
 
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
+
 WebUI.click(to)
 
-
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Highly Dissatisfied_NextButton')
+
+WebUI.delay(2)
+WebUI.waitForElementClickable(to, 30)
 
 WebUI.click(to)
 
