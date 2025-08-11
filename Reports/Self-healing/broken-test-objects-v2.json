@@ -1,0 +1,14 @@
+{
+  "brokenTestObjects": [
+    {
+      "approved": true,
+      "testObjectId": "Object Repository/Page_TellTims Canada Survey/label_Hot Beverage (e.g., Latte, Cappuccino, etc.)",
+      "brokenLocator": "//label[@id\u003d\u0027QID48-1-label\u0027]",
+      "brokenLocatorMethod": "XPATH",
+      "proposedLocator": "//span/label",
+      "proposedLocatorMethod": "XPATH",
+      "recoveryMethod": "XPATH",
+      "pathToScreenshot": "Reports/Self-healing/Object Repository/Page_TellTims Canada Survey/label_Hot Beverage (e.g., Latte, Cappuccino, etc.)_position.png"
+    }
+  ]
+}

@@ -4,6 +4,7 @@
    <name>TellTims</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>8d803b1f-a2d1-42af-af21-6a0062907942</testCaseGuid>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
@@ -12,7 +13,7 @@
       <variableId>b9456469-b422-4e14-8668-cd631bf65ad1</variableId>
    </variableLinks>
    <variable>
-      <defaultValue>''</defaultValue>
+      <defaultValue>'719281801041911050501'</defaultValue>
       <description></description>
       <id>b9456469-b422-4e14-8668-cd631bf65ad1</id>
       <masked>false</masked>
