@@ -4,12 +4,12 @@
    <name>TellTims</name>
    <tag></tag>
    <UUID>fb297a42-5255-4934-b3aa-3fd387ba8175</UUID>
-   <freeLicense>false</freeLicense>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
    <modifiedEdition>ENTERPRISE</modifiedEdition>
-   <modifiedVersion>10.1.1</modifiedVersion>
+   <modifiedVersion>10.3.1</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
-   <projectFileLocation>C:\Katalon\TellTims_PC\TellTims.prj</projectFileLocation>
+   <projectFileLocation>C:\Users\mehra\OneDrive\GitHub\TellTims_PC\TellTims.prj</projectFileLocation>
    <sourceContent>
       <sourceFolderList>
          <sourceFolderConfiguration>

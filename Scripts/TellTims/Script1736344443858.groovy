@@ -150,12 +150,20 @@ to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_The fol
 
 WebUI.click(to)
 
-//to = findTestObject('Object Repository/Page_TellTims Canada Survey/input_Something else_QRQID2913TEXT')
-//
-//WebUI.setText(to, 'Cleanness of front counter')
-//
-//WebUI.click(to_NextButton)
+//washroom?
+to = findTestObject('Object Repository/Page_TellTims Canada Survey/label_No1 Problem')
 
+WebUI.waitForElementPresent(to, 5)
+
+WebUI.scrollToElement(to, 2)
+
+WebUI.click(to)
+
+WebUI.delay(2)
+
+WebUI.click(to_NextButton)
+
+//likely1,2
 to = findTestObject('Object Repository/Page_TellTims Canada Survey/td_Likely1')
 
 WebUI.delay(2)
